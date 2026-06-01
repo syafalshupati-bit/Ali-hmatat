@@ -1,0 +1,6 @@
+{
+  "name": "Ali Al-Hamati Smart Assistant",
+  "description": "المساعد الذكي الشخصي للأستاذ علي الحماطي لتنظيم المهام اليومية، إعداد التقارير والخطابات، وتبويب المشاريع وتيسير اتخاذ القرارات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
